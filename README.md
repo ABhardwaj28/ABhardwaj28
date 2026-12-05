@@ -104,6 +104,42 @@
 
 <td width="50%" valign="top">
 
+### ✍️ WriteAhead
+
+Autocomplete writing assistant with a deterministic trie index, n-gram continuations and a Chrome extension that personalizes locally, with consent.
+
+**Python · FastAPI · Chrome MV3**
+
+<br>
+
+<a href="https://github.com/ABhardwaj28/hackathon-autocomplete-engine">
+View project →
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+### 🔐 VaultAuth SSO
+
+Zero-trust single sign-on with MFA, live session telemetry and one-click revocation of compromised devices.
+
+**React · TypeScript · FastAPI · OIDC**
+
+<br>
+
+<a href="https://github.com/ABhardwaj28/vaultauth-frontend">
+View project →
+</a>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td width="50%" valign="top">
+
 ### 🏎️ F1 Analytics Dashboard
 
 Motorsport analytics dashboard built around race telemetry, lap-time data, driver comparisons, tyre strategies and track information.
